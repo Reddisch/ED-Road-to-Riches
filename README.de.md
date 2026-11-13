@@ -39,8 +39,9 @@ Controllern, Handtracking oder dem Joystick bedienen.
 - [Python](https://www.python.org/downloads/) 3.10 oder neuer (mit Tcl/Tk, im normalen Installer enthalten)
 - Elite Dangerous (die Journale werden aus `%USERPROFILE%\Saved Games\Frontier Developments\Elite Dangerous`
   gelesen)
-- Für VR: [ED Overlay Board](https://github.com/Reddisch/ED-Overlay-Board). Die Joystick-Steuerung des
-  VR-Fensters braucht eine Version, die die Blickinformation bereitstellt (nach 0.4.0).
+- Für VR: [ED Overlay Board](https://github.com/Reddisch/ED-Overlay-Board) – ab Version
+  [0.5.0](https://github.com/Reddisch/ED-Overlay-Board/releases) für die Joystick-Steuerung
+  (es meldet, welches Fenster du gerade ansiehst).
 
 ## Start
 

@@ -36,8 +36,9 @@ and usable with controllers, hand tracking or your joystick.
 - Windows 10 or 11
 - [Python](https://www.python.org/downloads/) 3.10 or later (with Tcl/Tk, included in the normal installer)
 - Elite Dangerous (the journals are read from `%USERPROFILE%\Saved Games\Frontier Developments\Elite Dangerous`)
-- For VR: [ED Overlay Board](https://github.com/Reddisch/ED-Overlay-Board). Joystick control of the VR
-  window needs a version that publishes the gaze information (after 0.4.0).
+- For VR: [ED Overlay Board](https://github.com/Reddisch/ED-Overlay-Board) – version
+  [0.5.0](https://github.com/Reddisch/ED-Overlay-Board/releases) or later for the joystick control
+  (it publishes which window you are looking at).
 
 ## Start
 

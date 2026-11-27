@@ -11,6 +11,8 @@ and usable with controllers, hand tracking or your joystick.
 > **Unofficial tool.** Not affiliated with or endorsed by Spansh or Frontier Developments. Routes are
 > calculated by the Spansh website; please use it considerately (see [Spansh data](#spansh-data-and-privacy)).
 
+![Main window with a route in progress: settings on the left, route manifest with ticked systems and bodies on the right](docs/screenshots/main_en.png)
+
 > **Note:** This program was created with the help of AI (Claude by Anthropic) – code and texts.
 
 ## Features
@@ -89,6 +91,8 @@ When a new route arrives, bodies already in the scan log are removed and systems
 are skipped (their jumps are added to the next stop).
 
 ## VR window
+
+![VR window: next target with its value and jumps, route list and bodies, large buttons for VR](docs/screenshots/vr_en.png)
 
 **VR WINDOW** in the main window (or `--vr`) opens a second window titled **Road to Riches VR** with large
 text and buttons, made for being mirrored into VR. Messages appear in the window itself instead of dialogs.

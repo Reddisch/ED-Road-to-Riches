@@ -13,6 +13,8 @@ Controllern, Handtracking oder dem Joystick bedienen.
 > Die Routen berechnet die Spansh-Website; bitte rücksichtsvoll nutzen (siehe
 > [Spansh-Daten](#spansh-daten-und-datenschutz)).
 
+![Hauptfenster mit laufender Route: Einstellungen links, Routenliste mit abgehakten Systemen und Körpern rechts](docs/screenshots/main_de.png)
+
 > **Hinweis:** Dieses Programm wurde mit Hilfe von KI (Claude von Anthropic) erstellt – Code und Texte.
 
 ## Funktionen
@@ -93,6 +95,8 @@ Kommt eine neue Route, werden Körper aus dem Scan-Log entfernt, und Systeme ohn
 (ihre Sprünge werden dem nächsten Halt zugerechnet).
 
 ## VR-Fenster
+
+![VR-Fenster: nächstes Ziel mit Wert und Sprüngen, Routenliste und Körper, große Schaltflächen für VR](docs/screenshots/vr_de.png)
 
 **VR-FENSTER** im Hauptfenster (oder `--vr`) öffnet ein zweites Fenster mit dem Titel **Road to Riches VR**,
 mit großer Schrift und großen Knöpfen, gemacht zum Spiegeln in VR. Meldungen erscheinen im Fenster selbst
